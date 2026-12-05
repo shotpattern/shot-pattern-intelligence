@@ -2,8 +2,11 @@
 
 Shot Pattern Intelligence connects Claude to the golf data you record in the Shot Pattern app: your rounds, every
 shot, strokes gained against a benchmark for your level, your club distances and your launch monitor sessions.
-Coaches can read the players on their Coach Center roster. This plugin adds the Shot Pattern Intelligence connector
-and six skills that tell Claude which tools to call, in what order, and how to write up what they print.
+Coaches can read the players on their Coach Center roster: anyone who shares their player ID with the coach, from an
+adult taking lessons to a high school player under 18. A coach can read and compare, never change, import or delete a
+player's data; the privacy policy's "Young players and school teams" section says how young players' data is used.
+This plugin adds the Shot Pattern Intelligence connector and six skills that tell Claude which tools to call, in what
+order, and how to write up what they print.
 
 ## Skills
 
