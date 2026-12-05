@@ -24,9 +24,9 @@ the call and write up what it printed.
      If they give a date, use it.
 3. **One call to `get_bag_map`.**
    - `include_course: true` only if they said yes. Otherwise leave it out (it defaults to false).
-   - Window: pass the same window arguments as the rest of the conversation. With none, pass none: the default is the
-     last 12 months for both sources, not the last 20 rounds. For new clubs, pass `since` with that date, which sets
-     both sources.
+   - Window: pass the same window arguments as the rest of the conversation. If they name none, leave the window
+     arguments out; the default is the last 12 months for both sources, not the last 20 rounds. For new clubs, pass
+     `since` with that date, which sets both sources.
    - Use `session_ids` only when the player names particular range sessions. It changes the range only.
    - Pass `time_zone` if you know the player's home zone.
 4. **Act on the last line.**

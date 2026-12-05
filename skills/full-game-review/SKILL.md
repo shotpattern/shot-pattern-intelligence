@@ -20,9 +20,9 @@ write up what they printed.
    first, then pass its `student_id` to every call. Never ask for an id. If several players match, ask which one.
    - Note the tier, the units and the date range of the rounds.
    - If the profile prints a Benchmark fit line, mention it once, in the player's words, near the top.
-2. **The window.** Use the window the player names ("this season", "since June", "my last 30 rounds"). With none,
-   pass none: the default is the last 20 complete rounds. Pass the same window arguments, and `time_zone` if you
-   know the player's home zone, to every call below, so the numbers agree.
+2. **The window.** Use the window the player names ("this season", "since June", "my last 30 rounds"). If they name
+   no window, leave the window arguments out; the default is the last 20 complete rounds. Pass the same window
+   arguments, and `time_zone` if you know the player's home zone, to every call below, so the numbers agree.
 3. **`get_stats_summary`** on the window. It gives the strokes gained per round against the tier by category, the
    driving, approach, short game and putting tables, the doubles with what fixing each cause could save, and the
    "Putting speed control" section: a speed verdict for each putting band over the whole window. Take the speed
