@@ -1,3 +1,9 @@
+# Shot Pattern report template
+
+The code block below is a complete HTML page in the Shot Pattern house style. Copy it, from the doctype line to the
+closing html tag, into a new HTML file, then fill it as SKILL.md says. Keep the CSS as it is.
+
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -39,7 +45,7 @@ p{margin:0 0 6pt}
 .band h1{color:#fff}
 .band p{color:#fff;margin:0}
 .band .label{color:var(--bright)}
-/* The badge: at least 0.75 in across. If logo.png cannot load, the <object> shows the text wordmark inside it. */
+/* The badge, from the Shot Pattern website: at least 0.75 in across. If it cannot load, the <object> shows the text wordmark inside it. */
 .badge{flex:none;width:.85in;height:.85in}
 .wordmark{display:flex;align-items:center;justify-content:center;height:100%;font:800 11pt/1.1 Archivo,Helvetica,Arial,sans-serif;letter-spacing:.04em;color:#fff;text-align:center}
 
@@ -90,7 +96,7 @@ p{margin:0 0 6pt}
 
 <!-- Page 1 opens with the navy band. -->
 <header class="band">
-  <object class="badge" data="logo.png" type="image/png" aria-label="Shot Pattern">
+  <object class="badge" data="https://shotpattern.app/hubfs/Circle%20Logo%20-%20No%20Background%20-%20Most%20Used.png" type="image/png" aria-label="Shot Pattern">
     <span class="wordmark">SHOT<br>PATTERN</span>
   </object>
   <div>
@@ -171,7 +177,7 @@ p{margin:0 0 6pt}
 -->
 <div class="bag-page">
 <header class="band">
-  <object class="badge" data="logo.png" type="image/png" aria-label="Shot Pattern">
+  <object class="badge" data="https://shotpattern.app/hubfs/Circle%20Logo%20-%20No%20Background%20-%20Most%20Used.png" type="image/png" aria-label="Shot Pattern">
     <span class="wordmark">SHOT<br>PATTERN</span>
   </object>
   <div>
@@ -245,3 +251,4 @@ p{margin:0 0 6pt}
 
 </body>
 </html>
+```

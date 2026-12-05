@@ -20,9 +20,10 @@ the skill that fits the question. This skill turns them into a page that prints 
    - Otherwise, follow the skill that fits the question: `full-game-review`, `lesson-prep`, `team-report`,
      `progress-check` or `bag-map-report`. Without them, call the tools that question needs.
    - One player at a time. Never loop over rounds or a roster to fill a page.
-2. **Take the style from `template.html` in this skill's folder.** It holds the house style's CSS line for line,
-   the navy band, a key-finding card, a table and the bag-map page.
-   - If you can't read `template.html`, call `get_report_style` and build the page from its CSS block. Use the text
+2. **Take the style from `template.md` in this skill's folder.** Its code block is a complete HTML page: the house
+   style's CSS line for line, the navy band, a key-finding card, a table and the bag-map page. Copy the block into a
+   new `.html` file and fill that.
+   - If you can't read `template.md`, call `get_report_style` and build the page from its CSS block. Use the text
      wordmark in that case.
    - If the user asks for another look (their team's colours, no branding), do what they ask.
 3. **Fill the template.**
@@ -30,12 +31,9 @@ the skill that fits the question. This skill turns them into a page that prints 
    - Delete the example sections you don't use. Add sections by copying the ones there.
    - Keep the CSS as it is.
    - The band holds the report title, the player's name, the date range and the benchmark tier.
-4. **Place the badge (`logo.png` in this skill's folder).** The template loads `logo.png` from the page's own folder.
-   If it can't load, the page shows the text wordmark "SHOT PATTERN" in its place, so there is always one mark.
-   - **You write files** (Claude Code, Cowork): save the page, then copy `logo.png` next to it with a command.
-   - **You can run code but the page must stand alone** (an artifact, a file to download): embed the badge as a
-     `data:image/png;base64,` URI produced by a command, such as `base64 -i logo.png`. Never type base64 yourself.
-   - **Neither:** leave `data="logo.png"` as it is. The wordmark shows.
+4. **The badge.** The band loads the Shot Pattern badge from the Shot Pattern website. Leave that address as it is.
+   Where the image can't load (offline, or a host that blocks outside images), the page shows the text wordmark
+   "SHOT PATTERN" in its place, so there is always one mark.
    - Never redraw the badge in SVG or CSS, recolour it, stretch it or set it below 0.75 in across.
 5. **Make the PDF.**
    - Where you can run Chrome: `chrome --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`.

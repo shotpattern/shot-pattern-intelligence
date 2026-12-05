@@ -1,7 +1,7 @@
 {
   "name": "shot-pattern-intelligence",
   "displayName": "Shot Pattern Intelligence",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Strokes-gained analysis of your Shot Pattern golf data: full game reviews, lesson prep, team reports for coaches, progress checks, bag maps from launch monitor sessions, and printable reports in the Shot Pattern style. Sign in with your Shot Pattern account.",
   "author": {
     "name": "Shot Pattern",
