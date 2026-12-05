@@ -1,0 +1,20 @@
+{
+  "name": "shot-pattern-intelligence",
+  "displayName": "Shot Pattern Intelligence",
+  "version": "0.1.0",
+  "description": "Strokes-gained analysis of your Shot Pattern golf data: full game reviews, lesson prep, team reports for coaches, progress checks, bag maps from launch monitor sessions, and printable reports in the Shot Pattern style. Sign in with your Shot Pattern account.",
+  "author": {
+    "name": "Shot Pattern",
+    "url": "https://shotpattern.app",
+    "email": "support@shotpattern.app"
+  },
+  "homepage": "https://shotpattern.app/intelligence/guide",
+  "repository": "https://github.com/shotpattern/shot-pattern-intelligence",
+  "license": "MIT",
+  "keywords": ["golf", "strokes gained", "golf stats", "coaching", "launch monitor", "bag mapping", "shot pattern"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://shotpattern.app/intelligence/guide",
+  "supportUrl": "https://shotpattern.app/support",
+  "privacyPolicyUrl": "https://shotpattern.app/privacy-policy",
+  "termsOfServiceUrl": "https://shotpattern.app/terms-of-use"
+}
